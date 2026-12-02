@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-01T11:41:00.713277+00:00",
-  "signal_date": "2026-11-30",
-  "next_execution": "2026-12-01",
+  "generated_at": "2026-12-02T13:52:30.892026+00:00",
+  "signal_date": "2026-12-01",
+  "next_execution": "2026-12-02",
   "action": "BUY / ADD",
   "action_ko": "매수",
   "state": 1,
   "exposure": 1.0,
   "reason": "FAST_RISK: 장기추세 이탈 + 변동성 상승 -> 1.0x",
   "reason_plain": [
-    "장기 추세 이탈 · QQQ $658 / SMA150 $709",
-    "120일 모멘텀 -6.8% · 약세",
-    "60일 모멘텀 -8.2% · 강세 가속 기준 5.4% 미충족",
-    "20일 변동성 46.7% · 기준 19.8% 초과"
+    "장기 추세 이탈 · QQQ $670 / SMA150 $709",
+    "120일 모멘텀 -3.2% · 약세",
+    "60일 모멘텀 -6.7% · 강세 가속 기준 5.4% 미충족",
+    "20일 변동성 47.0% · 기준 19.8% 초과"
   ],
   "exposure_explanation": "기본 노출 구간: QQQ 중심으로 시장과 비슷한 수준의 노출을 유지합니다.",
   "nominal_weights": {
@@ -27,13 +27,13 @@
     "CASH": 1.0
   },
   "target_weights": {
-    "QQQ": 0.9872250366210937,
+    "QQQ": 0.938014013671875,
     "QLD": 0.0,
     "TQQQ": 0.0,
-    "CASH": 0.01277496337890625
+    "CASH": 0.061985986328125
   },
   "target_shares": {
-    "QQQ": 15.0,
+    "QQQ": 14.0,
     "QLD": 0.0,
     "TQQQ": 0.0
   },
@@ -41,13 +41,13 @@
     {
       "ticker": "QQQ",
       "side": "BUY",
-      "shares": 15.0,
+      "shares": 14.0,
       "current_shares": 0.0,
-      "target_shares": 15.0,
-      "price": 658.1500244140625,
-      "estimated_notional": 9872.250366210938,
+      "target_shares": 14.0,
+      "price": 670.010009765625,
+      "estimated_notional": 9380.14013671875,
       "side_ko": "매수",
-      "after_shares": 15.0,
+      "after_shares": 14.0,
       "quantity_check": true
     }
   ],
